@@ -2,7 +2,7 @@
 
 # 🎙️ n2-chatroom · 圆桌聊天室
 
-> *「拿不准的事，召集一桌人领域专家讨论，最后给你一个判断」*
+> *「拿不准的事，召集一桌领域专家讨论，最后给你一个判断」*
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-d97757)](https://claude.com/claude-code)
