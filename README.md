@@ -1,4 +1,17 @@
-# n2-chatroom · 圆桌聊天室
+<div align="center">
+
+# 🎙️ n2-chatroom · 圆桌聊天室
+
+> *「拿不准的事，召集一桌人替你吵一架，最后给你一个判断」*
+
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-d97757)](https://claude.com/claude-code)
+[![人物库](https://img.shields.io/badge/人物库-17%20位-green)](#人物库personas)
+[![语言](https://img.shields.io/badge/语言-中文-blue)]()
+
+</div>
+
+---
 
 一个 [Claude Code](https://claude.com/claude-code) Skill：就一个话题，召集多位**已蒸馏的真人格**并行发言，最后由 Claude 做判官总结。
 
